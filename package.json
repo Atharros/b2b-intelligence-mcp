@@ -1,0 +1,55 @@
+{
+  "name": "b2b-intelligence-mcp",
+  "version": "1.0.0",
+  "description": "Zero-browser MCP server exposing 7 hosted Apify B2B intelligence tools: Global KYB (GLEIF LEI, EU VIES, SEC EDGAR, OFAC, RDAP), EU/UK/US Public Tenders, AI-Readiness/llms.txt Audit, DACH Impressum + VIES, Multi-ATS Jobs (Greenhouse/Lever/Ashby), SaaS Opportunity Radar & EU Deals.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "b2b-intelligence-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "apify",
+    "kyb",
+    "compliance",
+    "gleif",
+    "ofac",
+    "vies",
+    "public-procurement",
+    "llms-txt",
+    "geo",
+    "greenhouse",
+    "ashby",
+    "lever",
+    "dach"
+  ],
+  "author": "3DPrintHelmstedt",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Atharros/b2b-intelligence-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
