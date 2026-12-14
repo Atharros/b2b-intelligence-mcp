@@ -2,8 +2,16 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-1.x-blue.svg)](https://modelcontextprotocol.io)
+[![Glama MCP Server](https://glama.ai/mcp/servers/Atharros/b2b-intelligence-mcp/badge)](https://glama.ai/mcp/servers/Atharros/b2b-intelligence-mcp)
 
 A lightweight **Model Context Protocol (MCP)** server giving **Claude Desktop, Claude Code, Cursor, Windsurf, and VS Code** direct access to **7 zero-browser, PII-conscious B2B intelligence tools** powered by hosted Apify Actors (transparent Pay-per-Event pricing, zero headless browser bloat, zero residential proxy markups).
+
+## Try Online via Glama
+
+This server is listed on [Glama MCP Servers](https://glama.ai/mcp/servers/Atharros/b2b-intelligence-mcp), where you can:
+
+- browse all 7 tools, input schemas, and check the server's quality score
+- test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## Available MCP Tools (7)
 
